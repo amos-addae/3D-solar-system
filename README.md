@@ -88,6 +88,4 @@ npm run build
 
 ```
 
-*(Tip: Keep your existing image link in `README.md` if you already uploaded the screenshot via GitHub's attachment URL rather than a local `screenshot.png` file in the repo root.)*
 
-```
