@@ -85,3 +85,6 @@ npm run build
 * [Three.js](https://threejs.org/)
 * React & TypeScript
 * Vite
+
+## Live demo URL 
+([https://amos-addae.github.io/3D-solar-system/](https://amos-addae.github.io/3D-solar-system/)
