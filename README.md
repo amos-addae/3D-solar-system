@@ -1,10 +1,9 @@
-<img width="1119" height="832" alt="image" src="https://github.com/user-attachments/assets/69e15c19-17b6-4817-924c-d4a6c9763c32" />
-
 # 3D Solar System
 
 An interactive 3D solar system built with **Three.js**, **React**, and **TypeScript**, featuring a glowing Sun, all eight planets with axial tilts and rings, and 19 major moons with procedural textures.
 
-![3D Solar System Preview](screenshot.png)
+<img width="1119" height="832" alt="image" src="https://github.com/user-attachments/assets/69e15c19-17b6-4817-924c-d4a6c9763c32" />
+
 
 ## Features
 
