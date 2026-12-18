@@ -85,7 +85,3 @@ npm run build
 * [Three.js](https://threejs.org/)
 * React & TypeScript
 * Vite
-
-```
-
-
