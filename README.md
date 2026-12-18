@@ -4,6 +4,8 @@
 
 An interactive 3D solar system built with **Three.js**, **React**, and **TypeScript**, featuring a glowing Sun, all eight planets with axial tilts and rings, and 19 major moons with procedural textures.
 
+![3D Solar System Preview](screenshot.png)
+
 ## Features
 
 - **Interactive 3D Scene:** Drag to rotate, scroll or pinch to zoom, and toggle slow auto-spin.
@@ -16,7 +18,7 @@ An interactive 3D solar system built with **Three.js**, **React**, and **TypeScr
   - **Uranus:** Miranda, Ariel, Umbriel, Titania, Oberon
   - **Neptune:** Proteus, Triton *(retrograde orbit on a steep tilt)*
 - **Procedural Textures:** Planet and cratered moon textures are generated directly in code (`src/textures.ts`) with no external image files required.
-- **Click-to-Focus & Info Cards:** Click any planet, moon, label, or bottom navigation button to smoothly zoom in and view facts (diameter, day length, year/orbital period, and parent planet). Clicking a planet also reveals its moon orbit lines, labels, and moon selector bar.
+- **Click-to-Focus & Info Cards:** Click any planet, moon, label, or bottom navigation button to smoothly zoom in and view facts (diameter, day length, orbital period, and parent planet). Clicking a planet also reveals its moon orbit lines, labels, and moon selector bar.
 - **Controls:**
   - Speed slider (`0×` to `5×`) and Pause/Play button
   - Toggle buttons for **Orbits**, **Labels**, and **Auto-spin**
@@ -27,9 +29,11 @@ An interactive 3D solar system built with **Three.js**, **React**, and **TypeScr
 ## Project Structure
 
 ```text
-interactive-3d-solar-system/
 ├── index.html
 ├── package.json
+├── package-lock.json
+├── tsconfig.json
+├── vite.config.ts
 └── src/
     ├── App.tsx        # UI controls, info cards, and planet/moon navigation
     ├── scene.ts       # Three.js scene, camera controls, orbits, and lighting
@@ -50,7 +54,7 @@ git clone [https://github.com/amos-addae/3D-solar-system.git](https://github.com
 
 2. Navigate into the project directory:
 ```bash
-cd 3D-solar-system/interactive-3d-solar-system
+cd 3D-solar-system
 
 ```
 
@@ -85,6 +89,6 @@ npm run build
 
 ```
 
-Paste that into the editor box, then click the green **Commit changes...** button in the top-right corner to save it.
+*(Tip: Keep your existing image link in `README.md` if you already uploaded the screenshot via GitHub's attachment URL rather than a local `screenshot.png` file in the repo root.)*
 
 ```
