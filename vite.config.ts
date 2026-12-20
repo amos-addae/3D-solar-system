@@ -20,4 +20,9 @@ export default defineConfig({
       "@": path.resolve(__dirname, "src"),
     },
   },
+  server: {
+    // Accept proxied dev hosts (GitHub Codespaces, Gitpod, container previews).
+    // This only affects the dev server, not the production build.
+    allowedHosts: true,
+  },
 });
