@@ -1,1 +1,70 @@
 @import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+/*
+ * Labels for the 3D bodies. Rendered by CSS2DRenderer in src/scene.ts, which
+ * positions one <button class="planet-label"> per body, so they live outside
+ * Tailwind's utility classes and need explicit styles.
+ */
+.planet-label {
+  appearance: none;
+  -webkit-appearance: none;
+  pointer-events: auto;
+  cursor: pointer;
+  font: 500 11px/1 system-ui, sans-serif;
+  color: rgba(255, 255, 255, 0.85);
+  padding: 3px 7px;
+  border-radius: 999px;
+  background: rgba(10, 14, 35, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(4px);
+  white-space: nowrap;
+}
+
+.planet-label:hover {
+  background: rgba(99, 102, 241, 0.7);
+}
+
+.planet-label:focus-visible {
+  outline: 2px solid #a5b4fc;
+  outline-offset: 2px;
+}
+
+.moon-label {
+  font-size: 10px;
+  padding: 2px 6px;
+  color: rgba(255, 255, 255, 0.7);
+  background: rgba(10, 14, 35, 0.4);
+}
+
+input[type="range"] {
+  accent-color: #818cf8;
+}
+
+.scene-spinner {
+  animation: scene-spin 0.9s linear infinite;
+}
+
+@keyframes scene-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scene-spinner {
+    animation: none;
+    border-top-color: #818cf8;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

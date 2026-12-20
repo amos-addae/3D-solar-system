@@ -4,9 +4,45 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Interactive 3D Solar System</title>
+    <meta
+      name="description"
+      content="Explore an interactive 3D solar system: all eight planets with axial tilts and rings, 19 major moons, and procedurally generated textures. Built with Three.js, React and TypeScript."
+    />
+    <meta name="theme-color" content="#02030a" />
+
+    <!-- Open Graph / social previews -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Interactive 3D Solar System" />
+    <meta
+      property="og:description"
+      content="Drag, zoom and click your way through the solar system — 8 planets, 19 moons, procedural textures, no images required."
+    />
+    <meta property="og:url" content="https://amos-addae.github.io/3D-solar-system/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Interactive 3D Solar System" />
+    <meta
+      name="twitter:description"
+      content="Drag, zoom and click your way through the solar system — 8 planets, 19 moons, procedural textures, no images required."
+    />
+
+    <!-- Inlined so the single-file build stays a single file. -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='8' fill='%23ffb02e'/%3E%3Cellipse cx='16' cy='16' rx='14' ry='5' fill='none' stroke='%236f86c9' stroke-width='2' transform='rotate(-20 16 16)'/%3E%3C/svg%3E"
+    />
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <div style="min-height: 100vh; display: grid; place-items: center; padding: 2rem; background: #02030a; color: #fff; font-family: system-ui, sans-serif; text-align: center">
+        <div>
+          <h1 style="font-size: 1.25rem; margin: 0 0 0.5rem">Interactive 3D Solar System</h1>
+          <p style="color: #9aa3b8; margin: 0">
+            This visualization is rendered with WebGL and needs JavaScript enabled.
+          </p>
+        </div>
+      </div>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
